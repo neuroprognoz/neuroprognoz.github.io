@@ -13867,10 +13867,10 @@
 "tour": "ESEA Season 59: Advanced Division - Europe",
 "tslug": "esea-season-59-advanced-division-europe",
 "p1": 0.396,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 1,
+"s2": 2,
+"ok": true,
 "noindex": false
 },
 "ttg-esports-vs-falcons-force-2026-12-02": {
@@ -14244,7 +14244,7 @@
 "t2": "MOUZ NXT",
 "tour": "ESL Challenger League Season 52: Europe - Cup 13",
 "tslug": "esl-challenger-league-season-52-europe-cup-13",
-"p1": 0.821,
+"p1": 0.824,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

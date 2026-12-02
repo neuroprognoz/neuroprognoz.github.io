@@ -14670,5 +14670,19 @@
 "s2": 0,
 "ok": null,
 "noindex": true
+},
+"abt-vs-spirit-academy-green-2026-12-04": {
+"slug": "abt-vs-spirit-academy-green-2026-12-04",
+"ts": 1796383800,
+"t1": "ABT",
+"t2": "Spirit Academy Green",
+"tour": "European Pro League Series 11 Play-In",
+"tslug": "european-pro-league-series-11-play-in",
+"p1": 0.515,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
 }
 }

@@ -14642,5 +14642,33 @@
 "s2": 0,
 "ok": null,
 "noindex": true
+},
+"lunacy-vs-drama-2026-12-03": {
+"slug": "lunacy-vs-drama-2026-12-03",
+"ts": 1796299200,
+"t1": "Lunacy",
+"t2": "Drama",
+"tour": "CCT Europe 2026 Series 15",
+"tslug": "cct-europe-2026-series-15",
+"p1": 0.562,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"leo-se-vs-coinstep-2026-12-04": {
+"slug": "leo-se-vs-coinstep-2026-12-04",
+"ts": 1796374800,
+"t1": "LEO SE",
+"t2": "Coinstep",
+"tour": "Svenska Elitserien Fall 2026",
+"tslug": "svenska-elitserien-fall-2026",
+"p1": 0.41,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": true
 }
 }

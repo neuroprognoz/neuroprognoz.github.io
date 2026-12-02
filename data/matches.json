@@ -14244,7 +14244,7 @@
 "t2": "MOUZ NXT",
 "tour": "ESL Challenger League Season 52: Europe - Cup 13",
 "tslug": "esl-challenger-league-season-52-europe-cup-13",
-"p1": 0.824,
+"p1": 0.825,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,
@@ -14614,5 +14614,33 @@
 "s2": 0,
 "ok": null,
 "noindex": false
+},
+"kzg-vs-ground-zero-2026-12-04": {
+"slug": "kzg-vs-ground-zero-2026-12-04",
+"ts": 1796378400,
+"t1": "KZG",
+"t2": "Ground Zero",
+"tour": "ESL Challenger League Season 52: Oceania - Cup 4",
+"tslug": "esl-challenger-league-season-52-oceania-cup-4",
+"p1": 0.226,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": true
+},
+"rooster-vs-staqued-2026-12-04": {
+"slug": "rooster-vs-staqued-2026-12-04",
+"ts": 1796378400,
+"t1": "Rooster",
+"t2": "Staqued",
+"tour": "ESL Challenger League Season 52: Oceania - Cup 4",
+"tslug": "esl-challenger-league-season-52-oceania-cup-4",
+"p1": 0.878,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": true
 }
 }

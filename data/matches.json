@@ -13937,10 +13937,10 @@
 "tour": "ESEA Season 59: Advanced Division - Europe",
 "tslug": "esea-season-59-advanced-division-europe",
 "p1": 0.453,
-"st": "current",
+"st": "finished",
 "s1": 0,
-"s2": 1,
-"ok": null,
+"s2": 2,
+"ok": true,
 "noindex": false
 },
 "forze-reload-vs-lunacy-2026-12-02": {
@@ -14188,7 +14188,7 @@
 "t2": "mellren",
 "tour": "ESL Challenger League Season 52: Europe - Cup 13",
 "tslug": "esl-challenger-league-season-52-europe-cup-13",
-"p1": 0.455,
+"p1": 0.454,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

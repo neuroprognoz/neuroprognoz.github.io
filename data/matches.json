@@ -14768,5 +14768,19 @@
 "s2": 0,
 "ok": null,
 "noindex": false
+},
+"abyssal-vs-zylic-2026-12-04": {
+"slug": "abyssal-vs-zylic-2026-12-04",
+"ts": 1796378400,
+"t1": "Abyssal",
+"t2": "Zylic",
+"tour": "ESL Challenger League Season 52: Oceania - Cup 4",
+"tslug": "esl-challenger-league-season-52-oceania-cup-4",
+"p1": 0.619,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": true
 }
 }

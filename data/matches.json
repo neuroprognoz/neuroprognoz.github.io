@@ -14449,7 +14449,7 @@
 },
 "vitality-vs-astralis-2026-12-03": {
 "slug": "vitality-vs-astralis-2026-12-03",
-"ts": 1796293800,
+"ts": 1796294700,
 "t1": "Vitality",
 "t2": "Astralis",
 "tour": "PGL Major Singapore 2026",
@@ -14708,7 +14708,7 @@
 "tslug": "cct-europe-2026-series-16",
 "p1": 0.738,
 "st": "current",
-"s1": 0,
+"s1": 1,
 "s2": 0,
 "ok": null,
 "noindex": false

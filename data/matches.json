@@ -14217,10 +14217,10 @@
 "tour": "ESL Challenger League Season 52: Europe - Cup 13",
 "tslug": "esl-challenger-league-season-52-europe-cup-13",
 "p1": 0.76,
-"st": "current",
-"s1": 1,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": true,
 "noindex": false
 },
 "inner-circle-academy-vs-lavked-2026-12-03": {
@@ -14232,7 +14232,7 @@
 "tslug": "esl-challenger-league-season-52-europe-cup-13",
 "p1": 0.629,
 "st": "current",
-"s1": 1,
+"s1": 2,
 "s2": 0,
 "ok": null,
 "noindex": false
@@ -14259,10 +14259,10 @@
 "tour": "ESL Challenger League Season 52: Europe - Cup 13",
 "tslug": "esl-challenger-league-season-52-europe-cup-13",
 "p1": 0.859,
-"st": "upcoming",
-"s1": 0,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": true,
 "noindex": false
 },
 "johnny-speeds-vs-pcific-2026-12-03": {
@@ -14273,10 +14273,10 @@
 "tour": "ESL Challenger League Season 52: Europe - Cup 13",
 "tslug": "esl-challenger-league-season-52-europe-cup-13",
 "p1": 0.427,
-"st": "upcoming",
-"s1": 0,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": false,
 "noindex": false
 },
 "meia-noite-vs-bestia-2026-12-04": {
@@ -14762,7 +14762,7 @@
 "t2": "Johnny Speeds",
 "tour": "CCT Europe 2026 Series 16",
 "tslug": "cct-europe-2026-series-16",
-"p1": 0.65,
+"p1": 0.635,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

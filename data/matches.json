@@ -14539,10 +14539,10 @@
 "tour": "PGL Major Singapore 2026",
 "tslug": "pgl-major-singapore-2026",
 "p1": 0.69,
-"st": "upcoming",
+"st": "finished",
 "s1": 0,
-"s2": 0,
-"ok": null,
+"s2": 2,
+"ok": false,
 "noindex": false
 },
 "fut-vs-g2-2026-12-03": {
@@ -14589,7 +14589,7 @@
 },
 "donstu-vs-ryvex-2026-12-03": {
 "slug": "donstu-vs-ryvex-2026-12-03",
-"ts": 1796298300,
+"ts": 1796299200,
 "t1": "DONSTU",
 "t2": "Ryvex",
 "tour": "European Pro League Series 11 Play-In",

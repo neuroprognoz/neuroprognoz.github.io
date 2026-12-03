@@ -14652,7 +14652,7 @@
 "tslug": "cct-europe-2026-series-15",
 "p1": 0.568,
 "st": "current",
-"s1": 0,
+"s1": 1,
 "s2": 1,
 "ok": null,
 "noindex": false
@@ -14721,10 +14721,10 @@
 "tour": "CCT Europe 2026 Series 16",
 "tslug": "cct-europe-2026-series-16",
 "p1": 0.505,
-"st": "current",
+"st": "finished",
 "s1": 0,
-"s2": 1,
-"ok": null,
+"s2": 2,
+"ok": false,
 "noindex": false
 },
 "ex-rustec-vs-leo-2026-12-03": {

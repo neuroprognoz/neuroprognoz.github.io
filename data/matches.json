@@ -14698,5 +14698,61 @@
 "s2": 0,
 "ok": null,
 "noindex": false
+},
+"forze-reload-vs-mouz-nxt-2026-12-03": {
+"slug": "forze-reload-vs-mouz-nxt-2026-12-03",
+"ts": 1796288400,
+"t1": "FORZE Reload",
+"t2": "MOUZ NXT",
+"tour": "CCT Europe 2026 Series 16",
+"tslug": "cct-europe-2026-series-16",
+"p1": 0.752,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"baks-vs-basement-boys-2026-12-03": {
+"slug": "baks-vs-basement-boys-2026-12-03",
+"ts": 1796299200,
+"t1": "BAKS",
+"t2": "BASEMENT BOYS",
+"tour": "CCT Europe 2026 Series 16",
+"tslug": "cct-europe-2026-series-16",
+"p1": 0.495,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"ex-rustec-vs-leo-2026-12-03": {
+"slug": "ex-rustec-vs-leo-2026-12-03",
+"ts": 1796310000,
+"t1": "ex-RUSTEC",
+"t2": "Leo",
+"tour": "CCT Europe 2026 Series 16",
+"tslug": "cct-europe-2026-series-16",
+"p1": 0.543,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"phantom-vs-donstu-2026-12-04": {
+"slug": "phantom-vs-donstu-2026-12-04",
+"ts": 1796374800,
+"t1": "Phantom",
+"t2": "DONSTU",
+"tour": "CCT Europe 2026 Series 16",
+"tslug": "cct-europe-2026-series-16",
+"p1": 0.798,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
 }
 }

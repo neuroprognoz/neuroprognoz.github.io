@@ -14491,7 +14491,7 @@
 },
 "betboom-vs-legacy-2026-12-03": {
 "slug": "betboom-vs-legacy-2026-12-03",
-"ts": 1796279400,
+"ts": 1796282100,
 "t1": "BetBoom",
 "t2": "Legacy",
 "tour": "PGL Major Singapore 2026",
@@ -14511,10 +14511,10 @@
 "tour": "PGL Major Singapore 2026",
 "tslug": "pgl-major-singapore-2026",
 "p1": 0.633,
-"st": "upcoming",
-"s1": 0,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": true,
 "noindex": false
 },
 "furia-vs-natus-vincere-2026-12-03": {
@@ -14749,6 +14749,20 @@
 "tour": "CCT Europe 2026 Series 16",
 "tslug": "cct-europe-2026-series-16",
 "p1": 0.799,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"hype-tech-vs-johnny-speeds-2026-12-04": {
+"slug": "hype-tech-vs-johnny-speeds-2026-12-04",
+"ts": 1796407200,
+"t1": "Hype Tech",
+"t2": "Johnny Speeds",
+"tour": "CCT Europe 2026 Series 16",
+"tslug": "cct-europe-2026-series-16",
+"p1": 0.65,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

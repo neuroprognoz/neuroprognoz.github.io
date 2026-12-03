@@ -14782,5 +14782,47 @@
 "s2": 0,
 "ok": null,
 "noindex": true
+},
+"furia-vs-1win-2026-12-04": {
+"slug": "furia-vs-1win-2026-12-04",
+"ts": 1796356800,
+"t1": "FURIA",
+"t2": "1win",
+"tour": "PGL Major Singapore 2026",
+"tslug": "pgl-major-singapore-2026",
+"p1": 0.77,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"fut-vs-spirit-2026-12-04": {
+"slug": "fut-vs-spirit-2026-12-04",
+"ts": 1796356800,
+"t1": "FUT",
+"t2": "Spirit",
+"tour": "PGL Major Singapore 2026",
+"tslug": "pgl-major-singapore-2026",
+"p1": 0.467,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"g2-vs-legacy-2026-12-04": {
+"slug": "g2-vs-legacy-2026-12-04",
+"ts": 1796365800,
+"t1": "G2",
+"t2": "Legacy",
+"tour": "PGL Major Singapore 2026",
+"tslug": "pgl-major-singapore-2026",
+"p1": 0.587,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
 }
 }

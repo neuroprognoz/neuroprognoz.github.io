@@ -14483,10 +14483,10 @@
 "tour": "PGL Major Singapore 2026",
 "tslug": "pgl-major-singapore-2026",
 "p1": 0.592,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 1,
+"s2": 2,
+"ok": false,
 "noindex": false
 },
 "betboom-vs-legacy-2026-12-03": {
@@ -14818,7 +14818,7 @@
 "t2": "Legacy",
 "tour": "PGL Major Singapore 2026",
 "tslug": "pgl-major-singapore-2026",
-"p1": 0.587,
+"p1": 0.591,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

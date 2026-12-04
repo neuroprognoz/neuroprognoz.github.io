@@ -15510,5 +15510,47 @@
 "s2": 0,
 "ok": null,
 "noindex": true
+},
+"baks-vs-mouz-nxt-2026-12-05": {
+"slug": "baks-vs-mouz-nxt-2026-12-05",
+"ts": 1796461200,
+"t1": "BAKS",
+"t2": "MOUZ NXT",
+"tour": "CCT Europe 2026 Series 16",
+"tslug": "cct-europe-2026-series-16",
+"p1": 0.627,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"forze-reload-vs-donstu-2026-12-05": {
+"slug": "forze-reload-vs-donstu-2026-12-05",
+"ts": 1796493600,
+"t1": "FORZE Reload",
+"t2": "DONSTU",
+"tour": "CCT Europe 2026 Series 16",
+"tslug": "cct-europe-2026-series-16",
+"p1": 0.734,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"nt-vs-lunacy-2026-12-06": {
+"slug": "nt-vs-lunacy-2026-12-06",
+"ts": 1796547600,
+"t1": "NT",
+"t2": "Lunacy",
+"tour": "CCT Europe 2026 Series 16",
+"tslug": "cct-europe-2026-series-16",
+"p1": 0.519,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
 }
 }

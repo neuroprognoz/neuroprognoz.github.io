@@ -14609,10 +14609,10 @@
 "tour": "European Pro League Series 11 Play-In",
 "tslug": "european-pro-league-series-11-play-in",
 "p1": 0.53,
-"st": "upcoming",
-"s1": 0,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": true,
 "noindex": false
 },
 "kzg-vs-ground-zero-2026-12-04": {
@@ -14833,10 +14833,10 @@
 "tour": "PGL Major Singapore 2026",
 "tslug": "pgl-major-singapore-2026",
 "p1": 0.401,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 1,
+"s2": 2,
+"ok": true,
 "noindex": false
 },
 "mouz-vs-nemiga-2026-12-04": {

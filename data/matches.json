@@ -14917,10 +14917,10 @@
 "tour": "ESL Challenger League Season 52: Asia - Cup 4",
 "tslug": "esl-challenger-league-season-52-asia-cup-4",
 "p1": 0.229,
-"st": "current",
-"s1": 1,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": false,
 "noindex": true
 },
 "fnatic-vs-sangal-2026-12-04": {
@@ -14960,7 +14960,7 @@
 "tslug": "journey-winter-2026",
 "p1": 0.539,
 "st": "current",
-"s1": 0,
+"s1": 1,
 "s2": 0,
 "ok": null,
 "noindex": false
@@ -15087,7 +15087,7 @@
 "p1": 0.648,
 "st": "current",
 "s1": 0,
-"s2": 0,
+"s2": 1,
 "ok": null,
 "noindex": false
 },
@@ -15140,7 +15140,7 @@
 "t2": "Isurus",
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
-"p1": 0.497,
+"p1": 0.496,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,
@@ -15275,7 +15275,7 @@
 },
 "leo-se-vs-xept-2026-12-04": {
 "slug": "leo-se-vs-xept-2026-12-04",
-"ts": 1796401800,
+"ts": 1796401200,
 "t1": "LEO SE",
 "t2": "XEPT",
 "tour": "Svenska Elitserien Fall 2026",

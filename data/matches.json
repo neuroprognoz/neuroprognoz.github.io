@@ -14413,10 +14413,10 @@
 "tour": "ESL Challenger League Season 52: North America - Cup 4",
 "tslug": "esl-challenger-league-season-52-north-america-cup-4",
 "p1": 0.828,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 2,
+"s2": 1,
+"ok": true,
 "noindex": false
 },
 "overtake-sector-vs-villainous-2026-12-04": {

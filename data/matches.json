@@ -14373,7 +14373,7 @@
 "p1": 0.472,
 "st": "current",
 "s1": 1,
-"s2": 1,
+"s2": 2,
 "ok": null,
 "noindex": true
 },
@@ -14944,7 +14944,7 @@
 "t2": "Nexus",
 "tour": "Journey Winter 2026",
 "tslug": "journey-winter-2026",
-"p1": 0.667,
+"p1": 0.668,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

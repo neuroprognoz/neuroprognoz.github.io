@@ -15272,5 +15272,19 @@
 "s2": 0,
 "ok": null,
 "noindex": true
+},
+"leo-se-vs-xept-2026-12-04": {
+"slug": "leo-se-vs-xept-2026-12-04",
+"ts": 1796401800,
+"t1": "LEO SE",
+"t2": "XEPT",
+"tour": "Svenska Elitserien Fall 2026",
+"tslug": "svenska-elitserien-fall-2026",
+"p1": 0.57,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
 }
 }

@@ -15085,10 +15085,10 @@
 "tour": "CCT Europe 2026 Series 15",
 "tslug": "cct-europe-2026-series-15",
 "p1": 0.648,
-"st": "current",
+"st": "finished",
 "s1": 2,
 "s2": 1,
-"ok": null,
+"ok": true,
 "noindex": false
 },
 "wbt-vs-lunacy-2026-12-04": {
@@ -15140,7 +15140,7 @@
 "t2": "Isurus",
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
-"p1": 0.496,
+"p1": 0.497,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,
@@ -15322,7 +15322,7 @@
 "t2": "Spirit",
 "tour": "PGL Major Singapore 2026",
 "tslug": "pgl-major-singapore-2026",
-"p1": 0.27,
+"p1": 0.272,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,
@@ -15426,5 +15426,47 @@
 "s2": 0,
 "ok": null,
 "noindex": false
+},
+"nemiga-vs-legacy-2026-12-05": {
+"slug": "nemiga-vs-legacy-2026-12-05",
+"ts": 1796450400,
+"t1": "Nemiga",
+"t2": "Legacy",
+"tour": "PGL Major Singapore 2026",
+"tslug": "pgl-major-singapore-2026",
+"p1": 0.678,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"nas-vs-blight-nv-2026-12-05": {
+"slug": "nas-vs-blight-nv-2026-12-05",
+"ts": 1796479200,
+"t1": "Nas",
+"t2": "bLight NV",
+"tour": "ESL Challenger League Season 52: Asia - Cup 4",
+"tslug": "esl-challenger-league-season-52-asia-cup-4",
+"p1": 0.457,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": true
+},
+"the-huns-vs-wxm-2026-12-05": {
+"slug": "the-huns-vs-wxm-2026-12-05",
+"ts": 1796479200,
+"t1": "The Huns",
+"t2": "WXM",
+"tour": "ESL Challenger League Season 52: Asia - Cup 4",
+"tslug": "esl-challenger-league-season-52-asia-cup-4",
+"p1": 0.659,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": true
 }
 }

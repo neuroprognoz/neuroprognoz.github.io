@@ -15086,7 +15086,7 @@
 "tslug": "cct-europe-2026-series-15",
 "p1": 0.648,
 "st": "current",
-"s1": 1,
+"s1": 2,
 "s2": 1,
 "ok": null,
 "noindex": false
@@ -15309,7 +15309,7 @@
 "tour": "Svenska Elitserien Fall 2026",
 "tslug": "svenska-elitserien-fall-2026",
 "p1": 0.413,
-"st": "current",
+"st": "upcoming",
 "s1": 0,
 "s2": 0,
 "ok": null,

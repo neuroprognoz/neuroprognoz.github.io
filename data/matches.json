@@ -14819,10 +14819,10 @@
 "tour": "PGL Major Singapore 2026",
 "tslug": "pgl-major-singapore-2026",
 "p1": 0.588,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 2,
+"s2": 1,
+"ok": true,
 "noindex": false
 },
 "natus-vincere-vs-vitality-2026-12-04": {
@@ -15210,7 +15210,7 @@
 "t2": "Procyon",
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
-"p1": 0.778,
+"p1": 0.776,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

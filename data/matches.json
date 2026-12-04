@@ -15043,10 +15043,10 @@
 "tour": "ESL Challenger League Season 52: Europe - Cup 13",
 "tslug": "esl-challenger-league-season-52-europe-cup-13",
 "p1": 0.834,
-"st": "current",
-"s1": 1,
+"st": "finished",
+"s1": 2,
 "s2": 1,
-"ok": null,
+"ok": true,
 "noindex": false
 },
 "acend-vs-xmeta-2026-12-04": {
@@ -15098,7 +15098,7 @@
 "t2": "Lunacy",
 "tour": "CCT Europe 2026 Series 15",
 "tslug": "cct-europe-2026-series-15",
-"p1": 0.522,
+"p1": 0.558,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,
@@ -15225,10 +15225,10 @@
 "tour": "CCT Europe 2026 Series 16",
 "tslug": "cct-europe-2026-series-16",
 "p1": 0.605,
-"st": "upcoming",
-"s1": 0,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": true,
 "noindex": false
 },
 "low-cortisol-br-vs-meia-noite-2026-12-05": {

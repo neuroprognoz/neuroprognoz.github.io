@@ -14301,10 +14301,10 @@
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
 "p1": 0.526,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 2,
+"s2": 1,
+"ok": true,
 "noindex": false
 },
 "isurus-vs-galorys-2026-12-04": {
@@ -14329,10 +14329,10 @@
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
 "p1": 0.744,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 2,
+"s2": 1,
+"ok": true,
 "noindex": false
 },
 "alka-vs-barca-2026-12-04": {
@@ -14944,7 +14944,7 @@
 "t2": "Nexus",
 "tour": "Journey Winter 2026",
 "tslug": "journey-winter-2026",
-"p1": 0.668,
+"p1": 0.667,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

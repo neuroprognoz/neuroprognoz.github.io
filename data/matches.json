@@ -15045,7 +15045,7 @@
 "p1": 0.834,
 "st": "current",
 "s1": 1,
-"s2": 0,
+"s2": 1,
 "ok": null,
 "noindex": false
 },
@@ -15294,7 +15294,7 @@
 "t2": "BIG",
 "tour": "Journey Winter 2026",
 "tslug": "journey-winter-2026",
-"p1": 0.55,
+"p1": 0.551,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

@@ -14637,10 +14637,10 @@
 "tour": "ESL Challenger League Season 52: Oceania - Cup 4",
 "tslug": "esl-challenger-league-season-52-oceania-cup-4",
 "p1": 0.898,
-"st": "upcoming",
-"s1": 0,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": true,
 "noindex": true
 },
 "lunacy-vs-drama-2026-12-03": {
@@ -14931,10 +14931,10 @@
 "tour": "Journey Winter 2026",
 "tslug": "journey-winter-2026",
 "p1": 0.673,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 2,
+"s2": 1,
+"ok": true,
 "noindex": false
 },
 "big-vs-nexus-2026-12-04": {

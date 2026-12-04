@@ -14945,10 +14945,10 @@
 "tour": "Journey Winter 2026",
 "tslug": "journey-winter-2026",
 "p1": 0.668,
-"st": "upcoming",
-"s1": 0,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": true,
 "noindex": false
 },
 "envy-vs-saw-2026-12-04": {

@@ -14749,10 +14749,10 @@
 "tour": "CCT Europe 2026 Series 16",
 "tslug": "cct-europe-2026-series-16",
 "p1": 0.785,
-"st": "upcoming",
-"s1": 0,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": true,
 "noindex": false
 },
 "hype-tech-vs-johnny-speeds-2026-12-04": {
@@ -15057,10 +15057,10 @@
 "tour": "CCT Europe 2026 Series 15",
 "tslug": "cct-europe-2026-series-15",
 "p1": 0.599,
-"st": "current",
+"st": "finished",
 "s1": 0,
-"s2": 1,
-"ok": null,
+"s2": 2,
+"ok": false,
 "noindex": true
 },
 "33-vs-hype-tech-2026-12-04": {

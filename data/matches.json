@@ -14665,10 +14665,10 @@
 "tour": "Svenska Elitserien Fall 2026",
 "tslug": "svenska-elitserien-fall-2026",
 "p1": 0.409,
-"st": "upcoming",
+"st": "finished",
 "s1": 0,
-"s2": 0,
-"ok": null,
+"s2": 2,
+"ok": true,
 "noindex": true
 },
 "abt-vs-spirit-academy-green-2026-12-04": {
@@ -14777,10 +14777,10 @@
 "tour": "ESL Challenger League Season 52: Oceania - Cup 4",
 "tslug": "esl-challenger-league-season-52-oceania-cup-4",
 "p1": 0.662,
-"st": "upcoming",
-"s1": 0,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": true,
 "noindex": true
 },
 "furia-vs-1win-2026-12-04": {
@@ -14869,7 +14869,7 @@
 },
 "aurora-vs-100-thieves-2026-12-04": {
 "slug": "aurora-vs-100-thieves-2026-12-04",
-"ts": 1796387400,
+"ts": 1796389200,
 "t1": "Aurora",
 "t2": "100 Thieves",
 "tour": "PGL Major Singapore 2026",

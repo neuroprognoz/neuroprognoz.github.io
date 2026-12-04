@@ -14625,7 +14625,7 @@
 "p1": 0.202,
 "st": "current",
 "s1": 0,
-"s2": 0,
+"s2": 1,
 "ok": null,
 "noindex": true
 },
@@ -14785,7 +14785,7 @@
 },
 "furia-vs-1win-2026-12-04": {
 "slug": "furia-vs-1win-2026-12-04",
-"ts": 1796383800,
+"ts": 1796387400,
 "t1": "FURIA",
 "t2": "1win",
 "tour": "PGL Major Singapore 2026",
@@ -15070,7 +15070,7 @@
 "t2": "Hype Tech",
 "tour": "CCT Europe 2026 Series 15",
 "tslug": "cct-europe-2026-series-15",
-"p1": 0.521,
+"p1": 0.519,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

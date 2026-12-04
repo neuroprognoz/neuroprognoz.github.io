@@ -14371,10 +14371,10 @@
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
 "p1": 0.472,
-"st": "current",
+"st": "finished",
 "s1": 1,
 "s2": 2,
-"ok": null,
+"ok": true,
 "noindex": true
 },
 "dendele-vs-bth-2026-12-04": {
@@ -14958,7 +14958,7 @@
 "t2": "SAW",
 "tour": "Journey Winter 2026",
 "tslug": "journey-winter-2026",
-"p1": 0.514,
+"p1": 0.517,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

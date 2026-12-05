@@ -15692,5 +15692,19 @@
 "s2": 0,
 "ok": null,
 "noindex": true
+},
+"phantom-vs-hype-tech-2026-12-06": {
+"slug": "phantom-vs-hype-tech-2026-12-06",
+"ts": 1796569200,
+"t1": "Phantom",
+"t2": "Hype Tech",
+"tour": "CCT Europe 2026 Series 16",
+"tslug": "cct-europe-2026-series-16",
+"p1": 0.646,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
 }
 }

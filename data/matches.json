@@ -15435,10 +15435,10 @@
 "tour": "PGL Major Singapore 2026",
 "tslug": "pgl-major-singapore-2026",
 "p1": 0.678,
-"st": "upcoming",
+"st": "finished",
 "s1": 0,
-"s2": 0,
-"ok": null,
+"s2": 2,
+"ok": false,
 "noindex": false
 },
 "nas-vs-blight-nv-2026-12-05": {

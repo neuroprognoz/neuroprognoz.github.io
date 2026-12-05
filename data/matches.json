@@ -16009,10 +16009,10 @@
 "tour": "Svenska Elitserien Fall 2026",
 "tslug": "svenska-elitserien-fall-2026",
 "p1": 0.584,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 2,
+"s2": 1,
+"ok": true,
 "noindex": true
 },
 "nexvoid-vs-ex-alter-ego-2026-12-06": {

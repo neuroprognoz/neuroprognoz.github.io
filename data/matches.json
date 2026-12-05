@@ -15902,5 +15902,19 @@
 "s2": 0,
 "ok": null,
 "noindex": false
+},
+"coinstep-vs-xept-2026-12-05": {
+"slug": "coinstep-vs-xept-2026-12-05",
+"ts": 1796474700,
+"t1": "Coinstep",
+"t2": "XEPT",
+"tour": "Svenska Elitserien Fall 2026",
+"tslug": "svenska-elitserien-fall-2026",
+"p1": 0.64,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
 }
 }

@@ -15944,5 +15944,47 @@
 "s2": 0,
 "ok": null,
 "noindex": false
+},
+"ninjas-in-pyjamas-vs-legacy-2026-12-06": {
+"slug": "ninjas-in-pyjamas-vs-legacy-2026-12-06",
+"ts": 1796536800,
+"t1": "Ninjas in Pyjamas",
+"t2": "Legacy",
+"tour": "PGL Major Singapore 2026",
+"tslug": "pgl-major-singapore-2026",
+"p1": 0.553,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"natus-vincere-vs-aurora-2026-12-06": {
+"slug": "natus-vincere-vs-aurora-2026-12-06",
+"ts": 1796545800,
+"t1": "Natus Vincere",
+"t2": "Aurora",
+"tour": "PGL Major Singapore 2026",
+"tslug": "pgl-major-singapore-2026",
+"p1": 0.647,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"mouz-vs-spirit-2026-12-06": {
+"slug": "mouz-vs-spirit-2026-12-06",
+"ts": 1796554800,
+"t1": "MOUZ",
+"t2": "Spirit",
+"tour": "PGL Major Singapore 2026",
+"tslug": "pgl-major-singapore-2026",
+"p1": 0.563,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
 }
 }

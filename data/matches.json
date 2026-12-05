@@ -15155,10 +15155,10 @@
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
 "p1": 0.367,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 1,
+"s2": 2,
+"ok": true,
 "noindex": false
 },
 "turma-do-pagode-vs-bestia-2026-12-05": {
@@ -15659,10 +15659,10 @@
 "tour": "Gamers Club Liga Série A: December 2026",
 "tslug": "gamers-club-liga-s-rie-a-december-2026",
 "p1": 0.566,
-"st": "upcoming",
+"st": "finished",
 "s1": 0,
-"s2": 0,
-"ok": null,
+"s2": 2,
+"ok": false,
 "noindex": true
 },
 "johnny-speeds-vs-leo-2026-12-06": {

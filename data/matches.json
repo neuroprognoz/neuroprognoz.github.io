@@ -15672,7 +15672,7 @@
 "t2": "Leo",
 "tour": "CCT Europe 2026 Series 16",
 "tslug": "cct-europe-2026-series-16",
-"p1": 0.59,
+"p1": 0.571,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,
@@ -15756,7 +15756,7 @@
 "t2": "EMPIRE",
 "tour": "ESL Challenger League Season 52: North America - Cup 4",
 "tslug": "esl-challenger-league-season-52-north-america-cup-4",
-"p1": 0.646,
+"p1": 0.647,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,
@@ -15798,7 +15798,7 @@
 "t2": "Isurus",
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
-"p1": 0.682,
+"p1": 0.681,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,
@@ -16051,10 +16051,10 @@
 "tour": "ESL Challenger League Season 52: Europe - Cup 13",
 "tslug": "esl-challenger-league-season-52-europe-cup-13",
 "p1": 0.653,
-"st": "upcoming",
-"s1": 0,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": true,
 "noindex": false
 },
 "magic-vs-inner-circle-academy-2026-12-05": {
@@ -16070,5 +16070,19 @@
 "s2": 0,
 "ok": true,
 "noindex": false
+},
+"s-kerorg-vs-kappa-bar-2026-12-05": {
+"slug": "s-kerorg-vs-kappa-bar-2026-12-05",
+"ts": 1796501100,
+"t1": "Sökerorg",
+"t2": "Kappa Bar",
+"tour": "Svenska Elitserien Fall 2026",
+"tslug": "svenska-elitserien-fall-2026",
+"p1": 0.669,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": true
 }
 }

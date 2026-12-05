@@ -15748,5 +15748,19 @@
 "s2": 0,
 "ok": null,
 "noindex": false
+},
+"detonate-vs-empire-2026-12-06": {
+"slug": "detonate-vs-empire-2026-12-06",
+"ts": 1796522400,
+"t1": "DETONATE",
+"t2": "EMPIRE",
+"tour": "ESL Challenger League Season 52: North America - Cup 4",
+"tslug": "esl-challenger-league-season-52-north-america-cup-4",
+"p1": 0.66,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
 }
 }

@@ -15832,5 +15832,33 @@
 "s2": 0,
 "ok": null,
 "noindex": false
+},
+"pain-vs-turma-do-pagode-2026-12-07": {
+"slug": "pain-vs-turma-do-pagode-2026-12-07",
+"ts": 1796594400,
+"t1": "paiN",
+"t2": "Turma do Pagode",
+"tour": "ESL Challenger League Season 52: South America - Cup 4",
+"tslug": "esl-challenger-league-season-52-south-america-cup-4",
+"p1": 0.653,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"dendele-vs-shinden-2026-12-07": {
+"slug": "dendele-vs-shinden-2026-12-07",
+"ts": 1796594400,
+"t1": "DENDELE",
+"t2": "ShindeN",
+"tour": "ESL Challenger League Season 52: South America - Cup 4",
+"tslug": "esl-challenger-league-season-52-south-america-cup-4",
+"p1": 0.662,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
 }
 }

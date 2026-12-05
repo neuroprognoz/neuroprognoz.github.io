@@ -16087,7 +16087,7 @@
 },
 "33-vs-nuclear-tigeres-2026-12-06": {
 "slug": "33-vs-nuclear-tigeres-2026-12-06",
-"ts": 1796547600,
+"ts": 1796569200,
 "t1": "33",
 "t2": "Nuclear TigeRES",
 "tour": "CCT Europe 2026 Series 15",
@@ -16101,7 +16101,7 @@
 },
 "xmeta-vs-genone-2026-12-06": {
 "slug": "xmeta-vs-genone-2026-12-06",
-"ts": 1796558400,
+"ts": 1796547600,
 "t1": "XMETA",
 "t2": "GenOne",
 "tour": "CCT Europe 2026 Series 15",
@@ -16115,12 +16115,12 @@
 },
 "wbt-vs-luntiki-2026-12-06": {
 "slug": "wbt-vs-luntiki-2026-12-06",
-"ts": 1796580000,
+"ts": 1796558400,
 "t1": "WBT",
 "t2": "LUNTIKI",
 "tour": "CCT Europe 2026 Series 15",
 "tslug": "cct-europe-2026-series-15",
-"p1": 0.591,
+"p1": 0.59,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

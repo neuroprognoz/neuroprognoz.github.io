@@ -15295,10 +15295,10 @@
 "tour": "Journey Winter 2026",
 "tslug": "journey-winter-2026",
 "p1": 0.574,
-"st": "current",
+"st": "finished",
 "s1": 0,
-"s2": 1,
-"ok": null,
+"s2": 2,
+"ok": false,
 "noindex": false
 },
 "coinstep-vs-s-kerorg-2026-12-04": {

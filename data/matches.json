@@ -15533,10 +15533,10 @@
 "tour": "CCT Europe 2026 Series 16",
 "tslug": "cct-europe-2026-series-16",
 "p1": 0.728,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 1,
+"s2": 2,
+"ok": false,
 "noindex": false
 },
 "nt-vs-lunacy-2026-12-06": {
@@ -15672,7 +15672,7 @@
 "t2": "Leo",
 "tour": "CCT Europe 2026 Series 16",
 "tslug": "cct-europe-2026-series-16",
-"p1": 0.571,
+"p1": 0.572,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

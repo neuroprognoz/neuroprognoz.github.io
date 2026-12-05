@@ -15546,7 +15546,7 @@
 "t2": "Lunacy",
 "tour": "CCT Europe 2026 Series 16",
 "tslug": "cct-europe-2026-series-16",
-"p1": 0.546,
+"p1": 0.58,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,
@@ -15883,10 +15883,10 @@
 "tour": "European Pro League Series 11",
 "tslug": "european-pro-league-series-11",
 "p1": 0.441,
-"st": "current",
+"st": "finished",
 "s1": 0,
 "s2": 2,
-"ok": null,
+"ok": true,
 "noindex": false
 },
 "marsborne-vs-regain-2026-12-07": {

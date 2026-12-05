@@ -15476,7 +15476,7 @@
 "t2": "B8",
 "tour": "Journey Winter 2026",
 "tslug": "journey-winter-2026",
-"p1": 0.273,
+"p1": 0.299,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,
@@ -15546,7 +15546,7 @@
 "t2": "Lunacy",
 "tour": "CCT Europe 2026 Series 16",
 "tslug": "cct-europe-2026-series-16",
-"p1": 0.537,
+"p1": 0.557,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,
@@ -15678,5 +15678,19 @@
 "s2": 0,
 "ok": null,
 "noindex": false
+},
+"avengers-vs-morningstar-2026-12-06": {
+"slug": "avengers-vs-morningstar-2026-12-06",
+"ts": 1796565600,
+"t1": "Avengers",
+"t2": "Morningstar",
+"tour": "ESL Challenger League Season 52: Asia - Cup 4",
+"tslug": "esl-challenger-league-season-52-asia-cup-4",
+"p1": 0.471,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": true
 }
 }

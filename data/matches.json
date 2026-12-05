@@ -16028,5 +16028,47 @@
 "s2": 0,
 "ok": null,
 "noindex": true
+},
+"kzg-vs-staqued-2026-12-06": {
+"slug": "kzg-vs-staqued-2026-12-06",
+"ts": 1796551200,
+"t1": "KZG",
+"t2": "Staqued",
+"tour": "ESL Challenger League Season 52: Oceania - Cup 4",
+"tslug": "esl-challenger-league-season-52-oceania-cup-4",
+"p1": 0.73,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"private-vs-johnny-speeds-2026-12-05": {
+"slug": "private-vs-johnny-speeds-2026-12-05",
+"ts": 1796493600,
+"t1": "PRIVATE",
+"t2": "Johnny Speeds",
+"tour": "ESL Challenger League Season 52: Europe - Cup 13",
+"tslug": "esl-challenger-league-season-52-europe-cup-13",
+"p1": 0.651,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"magic-vs-inner-circle-academy-2026-12-05": {
+"slug": "magic-vs-inner-circle-academy-2026-12-05",
+"ts": 1796493600,
+"t1": "magic",
+"t2": "Inner Circle Academy",
+"tour": "ESL Challenger League Season 52: Europe - Cup 13",
+"tslug": "esl-challenger-league-season-52-europe-cup-13",
+"p1": 0.8,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
 }
 }

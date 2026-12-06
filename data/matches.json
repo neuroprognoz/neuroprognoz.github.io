@@ -16122,7 +16122,7 @@
 "tslug": "cct-europe-2026-series-15",
 "p1": 0.608,
 "st": "current",
-"s1": 0,
+"s1": 1,
 "s2": 0,
 "ok": null,
 "noindex": true
@@ -16266,5 +16266,19 @@
 "s2": 0,
 "ok": null,
 "noindex": false
+},
+"zylic-vs-5dads-2026-12-06": {
+"slug": "zylic-vs-5dads-2026-12-06",
+"ts": 1796551200,
+"t1": "Zylic",
+"t2": "5dads",
+"tour": "ESL Challenger League Season 52: Oceania - Cup 4",
+"tslug": "esl-challenger-league-season-52-oceania-cup-4",
+"p1": 0.426,
+"st": "current",
+"s1": 1,
+"s2": 1,
+"ok": null,
+"noindex": true
 }
 }

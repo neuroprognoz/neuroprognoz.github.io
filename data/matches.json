@@ -15813,10 +15813,10 @@
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
 "p1": 0.741,
-"st": "upcoming",
+"st": "finished",
 "s1": 0,
-"s2": 0,
-"ok": null,
+"s2": 2,
+"ok": false,
 "noindex": false
 },
 "bestia-vs-axorfy-2026-12-06": {
@@ -15829,7 +15829,7 @@
 "p1": 0.758,
 "st": "current",
 "s1": 0,
-"s2": 1,
+"s2": 2,
 "ok": null,
 "noindex": false
 },
@@ -16092,7 +16092,7 @@
 "t2": "Nuclear TigeRES",
 "tour": "CCT Europe 2026 Series 15",
 "tslug": "cct-europe-2026-series-15",
-"p1": 0.46,
+"p1": 0.452,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

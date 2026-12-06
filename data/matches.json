@@ -15870,7 +15870,7 @@
 "tslug": "esl-challenger-league-season-52-oceania-cup-4",
 "p1": 0.426,
 "st": "current",
-"s1": 0,
+"s1": 1,
 "s2": 1,
 "ok": null,
 "noindex": true
@@ -16037,10 +16037,10 @@
 "tour": "ESL Challenger League Season 52: Oceania - Cup 4",
 "tslug": "esl-challenger-league-season-52-oceania-cup-4",
 "p1": 0.726,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 2,
+"s2": 1,
+"ok": true,
 "noindex": false
 },
 "private-vs-johnny-speeds-2026-12-05": {
@@ -16218,7 +16218,7 @@
 "t2": "ALKA",
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
-"p1": 0.554,
+"p1": 0.546,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

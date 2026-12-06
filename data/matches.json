@@ -15687,10 +15687,10 @@
 "tour": "ESL Challenger League Season 52: Asia - Cup 4",
 "tslug": "esl-challenger-league-season-52-asia-cup-4",
 "p1": 0.497,
-"st": "current",
-"s1": 1,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": false,
 "noindex": true
 },
 "phantom-vs-hype-tech-2026-12-06": {
@@ -15702,7 +15702,7 @@
 "tslug": "cct-europe-2026-series-16",
 "p1": 0.635,
 "st": "current",
-"s1": 0,
+"s1": 1,
 "s2": 0,
 "ok": null,
 "noindex": false
@@ -16087,7 +16087,7 @@
 },
 "33-vs-nuclear-tigeres-2026-12-06": {
 "slug": "33-vs-nuclear-tigeres-2026-12-06",
-"ts": 1796571900,
+"ts": 1796574000,
 "t1": "33",
 "t2": "Nuclear TigeRES",
 "tour": "CCT Europe 2026 Series 15",

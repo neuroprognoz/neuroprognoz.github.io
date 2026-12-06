@@ -16196,5 +16196,61 @@
 "s2": 0,
 "ok": null,
 "noindex": false
+},
+"barca-vs-procyon-2026-12-07": {
+"slug": "barca-vs-procyon-2026-12-07",
+"ts": 1796594400,
+"t1": "BARCA",
+"t2": "Procyon",
+"tour": "ESL Challenger League Season 52: South America - Cup 4",
+"tslug": "esl-challenger-league-season-52-south-america-cup-4",
+"p1": 0.636,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"axorfy-vs-alka-2026-12-07": {
+"slug": "axorfy-vs-alka-2026-12-07",
+"ts": 1796594400,
+"t1": "AXORFY",
+"t2": "ALKA",
+"tour": "ESL Challenger League Season 52: South America - Cup 4",
+"tslug": "esl-challenger-league-season-52-south-america-cup-4",
+"p1": 0.552,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"marsborne-vs-detonate-2026-12-07": {
+"slug": "marsborne-vs-detonate-2026-12-07",
+"ts": 1796608800,
+"t1": "Marsborne",
+"t2": "DETONATE",
+"tour": "ESL Challenger League Season 52: North America - Cup 4",
+"tslug": "esl-challenger-league-season-52-north-america-cup-4",
+"p1": 0.807,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"disfar-ados-vs-rush-2026-12-07": {
+"slug": "disfar-ados-vs-rush-2026-12-07",
+"ts": 1796661000,
+"t1": "DISFARÇADOS",
+"t2": "RUSH",
+"tour": "Gamers Club Liga Série A: December 2026",
+"tslug": "gamers-club-liga-s-rie-a-december-2026",
+"p1": 0.251,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
 }
 }

@@ -15981,10 +15981,10 @@
 "tour": "PGL Major Singapore 2026",
 "tslug": "pgl-major-singapore-2026",
 "p1": 0.527,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 1,
+"s2": 2,
+"ok": false,
 "noindex": false
 },
 "big-vs-saw-2026-12-05": {
@@ -16261,10 +16261,10 @@
 "tour": "European Pro League Series 11",
 "tslug": "european-pro-league-series-11",
 "p1": 0.393,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 2,
+"s2": 1,
+"ok": false,
 "noindex": false
 },
 "zylic-vs-5dads-2026-12-06": {

@@ -16168,5 +16168,33 @@
 "s2": 0,
 "ok": null,
 "noindex": false
+},
+"butterfly-vs-ex-rustec-2026-12-06": {
+"slug": "butterfly-vs-ex-rustec-2026-12-06",
+"ts": 1796580000,
+"t1": "Butterfly",
+"t2": "ex-RUSTEC",
+"tour": "CCT Europe 2026 Series 16",
+"tslug": "cct-europe-2026-series-16",
+"p1": 0.569,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
+},
+"leo-vs-drama-2026-12-06": {
+"slug": "leo-vs-drama-2026-12-06",
+"ts": 1796547600,
+"t1": "Leo",
+"t2": "Drama",
+"tour": "European Pro League Series 11",
+"tslug": "european-pro-league-series-11",
+"p1": 0.592,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
 }
 }

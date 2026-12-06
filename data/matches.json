@@ -15645,10 +15645,10 @@
 "tour": "Gamers Club Liga Série A: December 2026",
 "tslug": "gamers-club-liga-s-rie-a-december-2026",
 "p1": 0.493,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 1,
+"s2": 2,
+"ok": true,
 "noindex": false
 },
 "mibr-fe-vs-tropa-do-micha-2026-12-05": {
@@ -15785,10 +15785,10 @@
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
 "p1": 0.465,
-"st": "current",
-"s1": 1,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": false,
 "noindex": false
 },
 "barca-vs-isurus-2026-12-06": {

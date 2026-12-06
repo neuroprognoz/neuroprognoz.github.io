@@ -15575,10 +15575,10 @@
 "tour": "ESL Challenger League Season 52: Oceania - Cup 4",
 "tslug": "esl-challenger-league-season-52-oceania-cup-4",
 "p1": 0.658,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 2,
+"s2": 1,
+"ok": true,
 "noindex": false
 },
 "luntiki-vs-forze-reload-2026-12-05": {
@@ -16218,7 +16218,7 @@
 "t2": "ALKA",
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
-"p1": 0.552,
+"p1": 0.554,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

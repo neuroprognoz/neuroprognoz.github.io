@@ -16023,10 +16023,10 @@
 "tour": "ESL Challenger League Season 52: Asia - Cup 4",
 "tslug": "esl-challenger-league-season-52-asia-cup-4",
 "p1": 0.706,
-"st": "current",
+"st": "finished",
 "s1": 2,
 "s2": 1,
-"ok": null,
+"ok": true,
 "noindex": true
 },
 "kzg-vs-staqued-2026-12-06": {
@@ -16087,7 +16087,7 @@
 },
 "33-vs-nuclear-tigeres-2026-12-06": {
 "slug": "33-vs-nuclear-tigeres-2026-12-06",
-"ts": 1796574000,
+"ts": 1796574900,
 "t1": "33",
 "t2": "Nuclear TigeRES",
 "tour": "CCT Europe 2026 Series 15",
@@ -16122,7 +16122,7 @@
 "tslug": "cct-europe-2026-series-15",
 "p1": 0.608,
 "st": "current",
-"s1": 1,
+"s1": 2,
 "s2": 1,
 "ok": null,
 "noindex": true

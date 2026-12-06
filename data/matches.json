@@ -16163,10 +16163,10 @@
 "tour": "CCT Europe 2026 Series 15",
 "tslug": "cct-europe-2026-series-15",
 "p1": 0.702,
-"st": "current",
-"s1": 1,
+"st": "finished",
+"s1": 2,
 "s2": 1,
-"ok": null,
+"ok": true,
 "noindex": false
 },
 "butterfly-vs-ex-rustec-2026-12-06": {
@@ -16288,7 +16288,7 @@
 "t2": "Glitch",
 "tour": "European Pro League Series 11",
 "tslug": "european-pro-league-series-11",
-"p1": 0.562,
+"p1": 0.563,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

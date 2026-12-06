@@ -16140,5 +16140,19 @@
 "s2": 0,
 "ok": null,
 "noindex": true
+},
+"jumbo-vs-vitality-academy-2026-12-07": {
+"slug": "jumbo-vs-vitality-academy-2026-12-07",
+"ts": 1796659200,
+"t1": "JUMBO",
+"t2": "Vitality Academy",
+"tour": "ESEA Season 59: Advanced Division - Europe",
+"tslug": "esea-season-59-advanced-division-europe",
+"p1": 0.476,
+"st": "upcoming",
+"s1": 0,
+"s2": 0,
+"ok": null,
+"noindex": false
 }
 }

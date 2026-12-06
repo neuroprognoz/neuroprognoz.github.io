@@ -15967,10 +15967,10 @@
 "tour": "PGL Major Singapore 2026",
 "tslug": "pgl-major-singapore-2026",
 "p1": 0.644,
-"st": "upcoming",
-"s1": 0,
+"st": "finished",
+"s1": 2,
 "s2": 0,
-"ok": null,
+"ok": true,
 "noindex": false
 },
 "mouz-vs-spirit-2026-12-06": {
@@ -16108,7 +16108,7 @@
 "tslug": "cct-europe-2026-series-15",
 "p1": 0.632,
 "st": "current",
-"s1": 1,
+"s1": 2,
 "s2": 1,
 "ok": null,
 "noindex": false
@@ -16191,10 +16191,10 @@
 "tour": "European Pro League Series 11",
 "tslug": "european-pro-league-series-11",
 "p1": 0.592,
-"st": "upcoming",
-"s1": 0,
-"s2": 0,
-"ok": null,
+"st": "finished",
+"s1": 1,
+"s2": 2,
+"ok": false,
 "noindex": false
 },
 "barca-vs-procyon-2026-12-07": {
@@ -16204,7 +16204,7 @@
 "t2": "Procyon",
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
-"p1": 0.636,
+"p1": 0.624,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

@@ -15672,7 +15672,7 @@
 "t2": "Leo",
 "tour": "CCT Europe 2026 Series 16",
 "tslug": "cct-europe-2026-series-16",
-"p1": 0.552,
+"p1": 0.554,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,
@@ -16108,7 +16108,7 @@
 "tslug": "cct-europe-2026-series-15",
 "p1": 0.632,
 "st": "current",
-"s1": 0,
+"s1": 1,
 "s2": 1,
 "ok": null,
 "noindex": false

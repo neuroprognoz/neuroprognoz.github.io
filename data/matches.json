@@ -16107,10 +16107,10 @@
 "tour": "CCT Europe 2026 Series 15",
 "tslug": "cct-europe-2026-series-15",
 "p1": 0.632,
-"st": "current",
+"st": "finished",
 "s1": 2,
 "s2": 1,
-"ok": null,
+"ok": true,
 "noindex": false
 },
 "wbt-vs-luntiki-2026-12-06": {
@@ -16204,7 +16204,7 @@
 "t2": "Procyon",
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
-"p1": 0.624,
+"p1": 0.639,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

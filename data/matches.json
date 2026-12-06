@@ -15673,10 +15673,10 @@
 "tour": "CCT Europe 2026 Series 16",
 "tslug": "cct-europe-2026-series-16",
 "p1": 0.554,
-"st": "upcoming",
+"st": "finished",
 "s1": 0,
-"s2": 0,
-"ok": null,
+"s2": 2,
+"ok": false,
 "noindex": false
 },
 "avengers-vs-morningstar-2026-12-06": {

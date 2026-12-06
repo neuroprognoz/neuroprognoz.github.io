@@ -16025,7 +16025,7 @@
 "p1": 0.706,
 "st": "current",
 "s1": 0,
-"s2": 0,
+"s2": 1,
 "ok": null,
 "noindex": true
 },
@@ -16087,12 +16087,12 @@
 },
 "33-vs-nuclear-tigeres-2026-12-06": {
 "slug": "33-vs-nuclear-tigeres-2026-12-06",
-"ts": 1796569200,
+"ts": 1796571000,
 "t1": "33",
 "t2": "Nuclear TigeRES",
 "tour": "CCT Europe 2026 Series 15",
 "tslug": "cct-europe-2026-series-15",
-"p1": 0.457,
+"p1": 0.458,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,

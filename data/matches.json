@@ -15756,7 +15756,7 @@
 "t2": "EMPIRE",
 "tour": "ESL Challenger League Season 52: North America - Cup 4",
 "tslug": "esl-challenger-league-season-52-north-america-cup-4",
-"p1": 0.647,
+"p1": 0.646,
 "st": "upcoming",
 "s1": 0,
 "s2": 0,
@@ -15827,10 +15827,10 @@
 "tour": "ESL Challenger League Season 52: South America - Cup 4",
 "tslug": "esl-challenger-league-season-52-south-america-cup-4",
 "p1": 0.758,
-"st": "current",
+"st": "finished",
 "s1": 0,
 "s2": 2,
-"ok": null,
+"ok": false,
 "noindex": false
 },
 "pain-vs-turma-do-pagode-2026-12-07": {
